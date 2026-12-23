@@ -1,6 +1,7 @@
 ---
 name: pdf-structure-extractor
 description: Turn a PDF into a navigable structure on the user's own machine - a section outline with page numbers, Markdown with page markers, figures as PNG and tables as CSV. Use it whenever someone wants to explore, summarize, cite or pull content out of a long or complex PDF (research paper, technical report, standard, scanned document), asks for its table of contents, figures or tables, wants a PDF converted to Markdown, or needs a confidential PDF processed without uploading it to a parsing service. Not for creating, merging, signing or filling in PDFs.
+license: Apache-2.0
 compatibility: Python 3.10+, about 3 GB of free disk space, internet access for installation and first run only
 ---
 
